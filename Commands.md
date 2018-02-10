@@ -2,7 +2,7 @@
 
 Add HDL source file VHDL, Verilog or SystemVerilog to project.
 
-`
+```
 add_hdl_source(hdl_source_file
     [NAME hdl_name]
     [TYPE hdl_type]
@@ -19,4 +19,4 @@ add_hdl_source(hdl_source_file
     [OUTPUT_INCLUDES var]
     [OUTPUT_WORKING_DIRECTORY var]
 )
-`
+```
