@@ -1,2 +1,2 @@
 
-* add_hdl_source()
+* [Commands](https://github.com/tymonx/logic/wiki/Commands)  - all available project commands
