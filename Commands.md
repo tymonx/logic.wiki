@@ -32,4 +32,23 @@ HDL module name. If not provided, HDL name will be taken from HDL source file na
 
 * **ANALYSIS**
 
-asd
+Enable or disable HDL source file analysis using different simulation, lint or synthesis tool. On default this property is set to FALSE. When set to TRUE it will use all detected tools for analyzing HDL source file. You can choose one or more analysis tool separate by whitespaces. Available options:
+
+* Vivado
+* Quartus
+* ModelSim
+* Verilator
+
+Example:
+
+```
+add_hdl_source(my_hdl_module_1.sv
+    ANALYSIS
+        ModelSim Quartus
+)
+
+add_hdl_source(my_hdl_module_2.sv
+    ANALYSIS
+        TRUE
+)
+```
