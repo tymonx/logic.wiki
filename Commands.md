@@ -38,6 +38,14 @@ add_hdl_source(hdl_source_file
     [ANALYSIS <TRUE|FALSE|Vivado|Quartus|ModelSim|Verilator>...]
 )
 ```
+### Examples
+
+Adding HDL source file to project:
+
+```
+add_hdl_source(my_hdl_module.sv)
+```
+
 ### Properties
 
 * **NAME**
