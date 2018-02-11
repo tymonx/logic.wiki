@@ -50,7 +50,7 @@ add_hdl_source(my_hdl_module.sv)
 
 * **NAME**
 
-HDL module name. If not provided, HDL name will be taken from HDL source file name without file type extension. Good HDL practice is to keep HDL module name exactly as HDL source file name and only single declared HDL module per single file. HDL name should be unique and global to avoid name clashed in current project and imported (re-used) in other projects.
+HDL module name. If not provided, HDL name will be taken from HDL source file name without file type extension. Good HDL practice is to keep HDL module name exactly as HDL source file name and only single declared HDL module per single file. HDL name should be unique and global for avoiding name clashing in current project and imported (re-used) in other projects.
 
 * **ANALYSIS**
 
