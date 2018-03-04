@@ -1,3 +1,3 @@
 
 * [[Commands]] - available CMake commands
-* [[Printers]] - available custom UVM printers
+* [[Printers|Printer]] - available custom UVM printers
