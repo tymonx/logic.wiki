@@ -5,11 +5,6 @@ Example output for default `logic::axi4::stream::scoreboard` when fails:
 ```
 {
     "rx": {
-        "time": {
-            "total": 6.4e-08,
-            "begin": 1.115e-06,
-            "end": 1.179e-06
-        },
         "tid": {
             "width": 1,
             "value": "0x0"
@@ -62,11 +57,6 @@ Example output for default `logic::axi4::stream::scoreboard` when fails:
         ]
     },
    "tx": {
-        "time": {
-            "total": 7e-08,
-            "begin": 1.127e-06,
-            "end": 1.197e-06
-        },
         "tid": {
             "width": 1,
             "value": "0x0"
