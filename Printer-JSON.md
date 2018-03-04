@@ -1,5 +1,3 @@
-# UVM JSON Printer
-
 Interface: `logic/printer/json.hpp`
 
 Example output for default `logic::axi4::stream::scoreboard` when fails:
