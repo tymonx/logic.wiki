@@ -1,1 +1,1 @@
-* [[Printer JSON]]
+* [[JSON|Printer JSON]] - UVM printer class that prints UVM objects in JSON format
