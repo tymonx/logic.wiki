@@ -2,7 +2,7 @@ Interface: [logic/printer/json.hpp](https://github.com/tymonx/logic/blob/master/
 
 Example output for default [logic::axi4::stream::scoreboard](https://github.com/tymonx/logic/blob/master/src/logic/axi4/stream/scoreboard.cpp) when fails:
 
-```
+```json
 {
     "rx": {
         "tid": {
